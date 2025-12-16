@@ -1,0 +1,37 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "backend of final project",
+  "license": "ISC",
+  "author": "Pham Nguyen Duc Minh",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "@as-integrations/express4": "^1.1.2",
+    "axios": "^1.12.2",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.7.0",
+    "cookie": "^1.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "deepl-node": "^1.22.0",
+    "dotenv": "^17.2.2",
+    "emoji-regex": "^10.6.0",
+    "express": "^4.21.2",
+    "form-data": "^4.0.4",
+    "fs": "^0.0.1-security",
+    "graphql": "^16.11.0",
+    "iconv-lite": "^0.6.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.1",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10",
+    "socket.io": "^4.8.1",
+    "streamifier": "^0.1.1",
+    "workerpool": "^10.0.0"
+  }
+}
